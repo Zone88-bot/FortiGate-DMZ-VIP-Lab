@@ -4,7 +4,7 @@ Hands-on lab publishing an internal web server to the outside world **safely** w
 The web server lives in an isolated **DMZ**, is reachable from the "internet" through a **Virtual IP (DNAT + port forwarding)**, and can **not** reach the internal LAN or the internet if it is ever compromised.
 
 Built in **EVE-NG** with **FortiGate VM (FortiOS 7.4.13)** as part of my **Fortinet NSE 4** preparation.
-This is **Lab 2** of my NSE 4 lab series. Lab 1 (Small Office Internet Gateway): [FortiGate-Small-Office-Lab](https://github.com/<Zone88-bot/FortiGate-Small-Office-Lab)
+This is **Lab 2** of my NSE 4 lab series. Lab 1 (Small Office Internet Gateway): [FortiGate-Small-Office-Lab](https://github.com/Zone88-bot/FortiGate-Small-Office-Lab)
 
 ---
 
